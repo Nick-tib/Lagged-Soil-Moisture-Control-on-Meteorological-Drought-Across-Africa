@@ -47,7 +47,7 @@ for i in range(lat_size):
 
             valid = ~np.isnan(sm_t) & ~np.isnan(spei_future)
 
-            if valid.sum() > 20:
+            if valid.sum() > 100:
                 denom = sm_t[valid].sum()
                 if denom > 0:
                     soil_to_atm[i, j, k-1] = (
